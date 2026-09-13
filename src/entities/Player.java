@@ -77,7 +77,7 @@ public class Player extends Entidade {
             alpha = Math.max(0.0, Math.min(1.0, alpha));
             GameLib.drawExplosion(this.position_X, this.position_Y, alpha);
         } else if (this.state == State.ACTIVE) {
-            GameLib.setColor(java.awt.Color.BLUE);
+            GameLib.setColor(java.awt.Color.WHITE);
             GameLib.drawPlayer(this.position_X, this.position_Y, this.radius);
         }
     }

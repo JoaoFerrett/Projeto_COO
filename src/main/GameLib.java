@@ -203,11 +203,12 @@ class MyFrame extends JFrame {
 
 class MyKeyAdapter extends KeyAdapter{
 	
-	private int [] codes = {	KeyEvent.VK_UP,
-					KeyEvent.VK_DOWN,
-					KeyEvent.VK_LEFT,
-					KeyEvent.VK_RIGHT, 
-					KeyEvent.VK_CONTROL,
+	private int [] codes = {	
+					KeyEvent.VK_W,
+					KeyEvent.VK_S,
+					KeyEvent.VK_A,
+					KeyEvent.VK_D, 
+					KeyEvent.VK_L,
 					KeyEvent.VK_ESCAPE
 				};
 	
